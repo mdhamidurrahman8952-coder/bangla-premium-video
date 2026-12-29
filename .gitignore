@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+proj*/
+build/
+*.mp4
+*.mov
+*.wav
+*.onnx
+node_modules/
+.DS_Store
