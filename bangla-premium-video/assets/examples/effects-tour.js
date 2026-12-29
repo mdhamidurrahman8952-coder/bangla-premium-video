@@ -1,0 +1,11 @@
+// Effects tour, landscape, theme purple + theme2 yellow. It shows every effect once; a real video uses only a few.
+scene(0,'video',{side:'left',aura:'alt'},p=>{stack(p,p.area,{small:'এবার@36.92 একটু@37.1',big:'ভাবুন@37.4 তো@37.7',style:'d3'})});
+scene(38.2,'video',{side:'right',transition:'burn'},p=>{text(p,p.area,[['sm',74,'আজ@38.34 থেকে@38.6 ঠিক@38.94'],['big alt neon',200,'এক@39.12 বছর@39.38'],['big d3',150,'পর@39.64']])});
+scene(41.95,'video',{side:'left',mood:'red',moodAt:42.6},p=>{stack(p,p.area,{small:'আপনি@42.95 ঠিক@43.3 যেভাবে@43.54 আছেন@43.94',big:'সেভাবেই@44.4',tail:'চলবেন@44.86',red:1,style:'neon'})});
+scene(45.383,'video',{side:'left'},p=>{panel3d(p,130,120,640,840,{title:'অর্থাৎ@45.45',at:45.4,items:[['store','মার্কেটপ্লেস@45.98',45.98,1],['dices','ভাগ্য@48.44',48.08,1],['armchair','বসে@49.64 থাকবেন@49.96',49.4,1]]})});
+scene(50.36,'video',{side:'right',transition:'whip',mood:'mono'},p=>{glass(p,1060,300,760,470,50.4);text(p,{x:1120,y:535,w:640},[['sm',66,'এক@50.64 বছর@50.88 পরে@51.12'],['big red neon',130,'আফসোস@51.84']])});
+scene(52.567,'behind',{side:'left',aura:true,auraAt:53},p=>{const c=stack(p,p.area,{small:'আর@52.82',big:'দ্বিতীয়@53.02|রাস্তা@53.48',tail:'মার্কেটপ্লেসের@54.12 বাইরে@54.94',style:'d3 alt'});sparkle(p,760,300,130,53.6)});
+scene(55.4,'video',{side:'left',silhouette:'alt',silAt:55.6,silEnd:57.2,mood:'dark',aura:'alt'},p=>{stack(p,p.area,{small:'সরাসরি@55.7 বিদেশি@56.22',big:'ক্লায়েন্ট@56.66',tail:'খুঁজে@57.38 বের@57.7 করার@57.94 সিস্টেম@58.9',alt:1,style:'neon'})});
+scene(59.967,'video',{side:'left',mood:'theme'},p=>{stack(p,p.area,{small:'দ্বিতীয়@60.5 রাস্তায়@60.86 আপনাকে@61.62',big:'হাত@62.04 ধরে@62.34',tail:'নিয়ে@62.56 যেতে@62.76',style:'solid d3'})});
+scene(62.95,'hero',{side:'left',aura:'alt'},p=>{text(p,p.area,[['sm',70,'আমরা@63.06'],['big alt neon',150,'আপনার@63.36 নাম@63.96'],['sm',84,'২@65.28 দিনের@65.56'],['big d3',150,'ক্লায়েন্ট@65.8 হান্টিং@66.24'],['big solid slant',110,'চ্যালেঞ্জ@66.6']]);sparkle(p,800,250,110,64.3)});
+scene(66.967,'light',{transition:'left'},p=>{cards(p,110,200,900,190,40,[['x','মুখস্থ@67.7 থিওরি@68 নয়@68.42',67.6,1],['check','হাতে-কলমে@69.06 শেখানো@69.6 হবে@69.9',69]]);inset(p,1150,120,640,840)});
