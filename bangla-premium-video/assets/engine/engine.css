@@ -1,0 +1,86 @@
+:root{--fn:BN,BNL,sans-serif}[lang=en]{--fn:EN,BNL,BN,sans-serif}
+/* English: no vowel signs above the line, so lines can sit tighter and letters closer */
+[lang=en] .big{letter-spacing:-.022em;line-height:1.08}[lang=en] .sm{line-height:1.24;letter-spacing:-.008em}[lang=en] .tag{padding:.2em .8em}
+/* fonts come from build/fonts.css, chosen in project.json */
+:root{--a1:#a5dbff;--a2:#3fa0ff;--a3:#1262ee;--a4:#0a46c4;--mid:#5cc0ff;--dk:#061740;--dk2:#030c22;--dk3:#0f3c8f;--lt:#b9daff;--on:#fff;--ink:#0b2350}
+[data-theme=lime]{--a1:#e9ffa6;--a2:#b8f020;--a3:#8fce00;--a4:#3f6b00;--mid:#d2ff4d;--dk:#111d07;--dk2:#070d03;--dk3:#2f4a12;--lt:#e3ffb0;--on:#14200a;--ink:#1a2b08}
+[data-theme=green]{--a1:#b4f8d6;--a2:#2fd98a;--a3:#0b9b5a;--a4:#066a3d;--mid:#5cf0ab;--dk:#04251a;--dk2:#02120c;--dk3:#0b5a3c;--lt:#bff5da;--on:#fff;--ink:#05301f}
+[data-theme=yellow]{--a1:#fff2b0;--a2:#ffc92e;--a3:#f5a800;--a4:#9c6200;--mid:#ffe06a;--dk:#1f1803;--dk2:#0f0b01;--dk3:#4a3a08;--lt:#ffecb0;--on:#2a1c00;--ink:#2e2206}
+[data-theme=orange]{--a1:#ffd9b8;--a2:#ff8f33;--a3:#e65400;--a4:#a83a00;--mid:#ffb066;--dk:#2a1205;--dk2:#140802;--dk3:#6b2c0a;--lt:#ffdcc0;--on:#fff;--ink:#3a1905}
+[data-theme=purple]{--a1:#e6ccff;--a2:#a855f7;--a3:#7a1fe0;--a4:#5210a8;--mid:#c084fc;--dk:#1c0838;--dk2:#0e031f;--dk3:#4a1791;--lt:#e4ccff;--on:#fff;--ink:#2a0d52}
+/* cream paper, near-black cards, yellow words */
+[data-theme=cream]{--a1:#fff696;--a2:#f5d614;--a3:#e3b900;--a4:#7d6100;--mid:#ffe75c;--dk:#16140a;--dk2:#0b0a05;--dk3:#322d14;--lt:#fff1b8;--on:#1c1800;--ink:#2a2610}
+/* second colour. Used by the style 'alt' and by props that take alt */
+:root{--b1:#fff2a8;--b2:#ffd21f;--b3:#f2a900;--b4:#9c6200;--bon:#2a1c00}
+[data-theme2=blue]{--b1:#a5dbff;--b2:#3fa0ff;--b3:#1262ee;--b4:#0a46c4;--bon:#fff}[data-theme2=lime]{--b1:#e9ffa6;--b2:#b8f020;--b3:#8fce00;--b4:#3f6b00;--bon:#14200a}[data-theme2=green]{--b1:#b4f8d6;--b2:#2fd98a;--b3:#0b9b5a;--b4:#066a3d;--bon:#fff}[data-theme2=orange]{--b1:#ffd9b8;--b2:#ff8f33;--b3:#e65400;--b4:#a83a00;--bon:#fff}[data-theme2=purple]{--b1:#e6ccff;--b2:#a855f7;--b3:#7a1fe0;--b4:#5210a8;--bon:#fff}
+*{box-sizing:border-box;margin:0}body{overflow:hidden;background:var(--dk);font-family:var(--fn);color:#fff}
+.L{position:absolute;inset:0;overflow:hidden}.a{position:absolute}canvas{display:block}svg{width:100%;height:100%;display:block}
+.cam{position:absolute;left:0;top:0;transform-origin:0 0}
+.col{position:absolute;display:flex;flex-direction:column}
+.ln{display:flex;gap:.24em;white-space:nowrap;align-items:center}.w{display:inline-block}
+.en{font-family:EN,BNL,BN;font-weight:600}
+.sm{font-weight:500;line-height:1.3;text-shadow:0 3px 16px rgba(0,5,20,.55)}
+.big{font-weight:700;line-height:1.2}.big .en{font-weight:800}
+/* tall padding: Bangla vowel signs above and below the line are clipped by background-clip without it */
+.big .w{background:linear-gradient(180deg,#fff 14%,var(--a1) 48%,var(--a2) 82%);-webkit-background-clip:text;color:transparent;padding:.36em .05em .3em;margin:-.36em -.05em -.3em}
+.big.red .w,.card .big.red .w,.big.red.onc .w{background-image:linear-gradient(180deg,#ffe3e6 10%,#ff8a99 48%,#ff3d5a 84%)!important}
+.light .sm{color:var(--ink);text-shadow:none}.light .big .w{background-image:linear-gradient(180deg,var(--a3) 5%,var(--a4) 75%)}
+.light .big.red:not(.onc) .w{background-image:linear-gradient(180deg,#ff5a72,#cf1536)!important}
+.card{position:absolute;border-radius:34px;background:radial-gradient(120% 130% at 15% 0,var(--dk3) 0,var(--dk) 50%,var(--dk2) 100%);border:2px solid color-mix(in srgb,var(--a2) 30%,transparent);box-shadow:0 34px 70px -18px color-mix(in srgb,var(--dk) 60%,transparent),inset 0 1px 0 rgba(255,255,255,.14)}
+.card .sm,.sm.onc{color:#fff!important}.card .big .w,.big.onc .w{background-image:linear-gradient(180deg,#fff 14%,var(--a1) 48%,var(--a2) 82%)!important}
+.light{background:radial-gradient(60% 90% at 6% 0,var(--lt) 0,transparent 70%),radial-gradient(60% 90% at 100% 100%,var(--lt) 0,transparent 70%),#fbfcff}
+.dark{background:radial-gradient(70% 80% at 50% 35%,var(--dk3) 0,var(--dk) 50%,var(--dk2) 100%)}
+.dots{position:absolute;inset:-60px;background-image:radial-gradient(color-mix(in srgb,var(--a3) 18%,transparent) 2.2px,transparent 2.8px);background-size:50px 50px}
+.dark .dots{background-image:radial-gradient(color-mix(in srgb,var(--a1) 14%,transparent) 2.2px,transparent 2.8px)}
+.ib{border-radius:26px;background:linear-gradient(160deg,var(--mid),var(--a3));color:var(--on);box-shadow:0 14px 34px color-mix(in srgb,var(--a3) 45%,transparent),inset 0 2px 0 rgba(255,255,255,.45);flex:none}
+.ib.r{color:#fff;background:linear-gradient(160deg,#ff7a8c,#e0203f);box-shadow:0 14px 34px rgba(224,32,63,.42),inset 0 2px 0 rgba(255,255,255,.4)}
+.pill{background:linear-gradient(180deg,var(--mid),var(--a3));border-radius:99px;box-shadow:0 18px 50px color-mix(in srgb,var(--a3) 45%,transparent),inset 0 2px 0 rgba(255,255,255,.5);color:var(--on)!important}
+/* v2: more text styles. .g carries the gradient so a word can also be split into letters */
+.big .w.split{background:none;color:inherit;padding:0;margin:0;-webkit-background-clip:border-box}
+.big .g{display:inline-block;background:linear-gradient(180deg,#fff 14%,var(--a1) 48%,var(--a2) 82%);-webkit-background-clip:text;color:transparent;padding:.36em 0 .3em;margin:-.36em 0 -.3em}
+.big.red .g{background-image:linear-gradient(180deg,#ffe3e6 10%,#ff8a99 48%,#ff3d5a 84%)}
+.light .big:not(.onc) .g{background-image:linear-gradient(180deg,var(--a3) 5%,var(--a4) 75%)}
+.big.solid .w,.big.solid .g{background:none;color:#fff;-webkit-text-fill-color:#fff}.light .big.solid:not(.onc) .w,.light .big.solid:not(.onc) .g{color:var(--ink);-webkit-text-fill-color:var(--ink)}
+.big.outline .w,.big.outline .g{background:none!important;color:transparent;-webkit-text-stroke:.022em var(--a2)}
+.big.glow .w,.big.glow .g{filter:drop-shadow(0 0 .12em var(--a2))}
+.big .w.split,.light .big .w.split,.card .big .w.split,.big.onc .w.split,.big.red .w.split{background:none!important}
+.card .big .g,.big.onc .g{background-image:linear-gradient(180deg,#fff 14%,var(--a1) 48%,var(--a2) 82%)}
+.tail{align-self:flex-end;opacity:.86;font-weight:500}.sm.tail{line-height:1.2}
+.tag{align-self:flex-start;background:var(--a2);color:var(--on)!important;border-radius:9em;padding:.16em .75em .1em;font-weight:700;text-shadow:none!important;box-shadow:0 .3em .9em rgba(0,0,0,.3)}
+.tag::before{content:"";width:.28em;height:.28em;border-radius:50%;background:var(--on);margin-right:.1em}
+.mark{background:var(--dk);border-radius:.18em;padding:.1em .34em .02em}.dark .mark,.foot .mark{background:color-mix(in srgb,var(--a4) 88%,transparent)}.light .big.mark .w{background-image:linear-gradient(180deg,#fff 14%,var(--a1) 48%,var(--a2) 82%)!important}
+/* bright, clean footage: dark ink instead of a dark gradient */
+.inkdark .sm:not(.tag){color:var(--dk2)!important;text-shadow:0 0 14px rgba(255,255,255,.55)}.inkdark .big:not(.red) .w,.inkdark .big:not(.red) .g{background-image:linear-gradient(180deg,var(--a3),var(--a4) 70%)}
+.gridbg{position:absolute;inset:0;background:#fff;background-image:linear-gradient(color-mix(in srgb,var(--a2) 16%,transparent) 2px,transparent 2px),linear-gradient(90deg,color-mix(in srgb,var(--a2) 16%,transparent) 2px,transparent 2px);background-size:84px 84px}
+/* v3: second colour, slant, 3D and neon. Filters sit on the line so word animations stay free */
+.big.alt .w:not(.split),.big.alt .g,.card .big.alt .w:not(.split),.big.alt.onc .w:not(.split){background-image:linear-gradient(180deg,#fff 10%,var(--b1) 42%,var(--b2) 78%)!important}
+.light .big.alt:not(.onc) .w:not(.split),.light .big.alt:not(.onc) .g{background-image:linear-gradient(180deg,var(--b3),var(--b4) 80%)!important}
+.sm.alt{color:var(--b2)!important}
+.slant,.d3{transform:skewX(-9deg)}
+.d3{--e:var(--a4);filter:drop-shadow(.012em .014em 0 var(--e)) drop-shadow(.012em .014em 0 var(--e)) drop-shadow(.012em .014em 0 var(--e)) drop-shadow(.03em .07em .06em rgba(0,0,0,.6))}
+.d3.alt{--e:var(--b4)}.d3.red{--e:#8f0f28}.d3.solid{--e:#5b6474}
+.d3 .w:not(.split),.d3 .g{padding-right:.09em;margin-right:-.04em}
+.neon{--n:var(--a2);filter:drop-shadow(0 0 .045em var(--n)) drop-shadow(0 0 .2em var(--n))}
+.neon.alt{--n:var(--b2)}.neon.red{--n:#ff2146}
+.big.neon .w:not(.split),.big.neon .g{background-image:linear-gradient(180deg,#fff,color-mix(in srgb,var(--n) 45%,#fff))!important}
+.glass{position:absolute;border-radius:40px;background:linear-gradient(135deg,rgba(255,255,255,.26),rgba(255,255,255,.08));-webkit-backdrop-filter:blur(22px) saturate(1.25);backdrop-filter:blur(22px) saturate(1.25);border:2px solid rgba(255,255,255,.42);box-shadow:0 30px 70px rgba(5,8,25,.35),inset 0 1px 0 rgba(255,255,255,.55)}
+.ib.alt{background:linear-gradient(160deg,var(--b1),var(--b3));color:var(--bon);box-shadow:0 14px 34px color-mix(in srgb,var(--b3) 45%,transparent),inset 0 2px 0 rgba(255,255,255,.5)}
+.pill.alt{background:linear-gradient(180deg,var(--b1),var(--b3));color:var(--bon)!important;box-shadow:0 18px 50px color-mix(in srgb,var(--b3) 45%,transparent),inset 0 2px 0 rgba(255,255,255,.6)}
+
+[data-theme=cream] .light{background:radial-gradient(60% 60% at 50% 38%,#fffdf3 0,transparent 75%),#fdf8e2}
+[data-theme=cream] .light .big:not(.onc):not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .w:not(.split),[data-theme=cream] .light .big:not(.onc):not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .split .g{background-image:linear-gradient(180deg,#3a3516,#16140a)}
+[data-theme=cream] .card .big:not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .w:not(.split),[data-theme=cream] .big.onc:not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .w:not(.split),[data-theme=cream] .card .big:not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .split .g,[data-theme=cream] .big.onc:not(.red):not(.alt):not(.solid):not(.outline):not(.mark):not(.neon) .split .g{background-image:linear-gradient(180deg,#fff696 12%,#f5d614 78%)!important}
+[data-theme=cream] #sh{--a4:#2d2b24;--a3:#3b3829}
+
+/* v5: bento cards. Dark by default, the main one fills with the theme colour */
+.cell{position:absolute;box-sizing:border-box;border-radius:40px;overflow:hidden;background:linear-gradient(160deg,color-mix(in srgb,var(--dk) 82%,#5b6478),color-mix(in srgb,var(--dk2) 92%,#5b6478));border:2px solid color-mix(in srgb,var(--a2) 20%,transparent);box-shadow:0 30px 70px rgba(4,8,24,.34);color:#fff}
+.cell .col{position:absolute}.cell .sm{color:#fff!important;text-shadow:none!important}
+.cell .ci{position:absolute;color:var(--a2)}.cell .cn{position:absolute;font-weight:700;line-height:1.25;color:var(--a2);letter-spacing:-.02em;white-space:nowrap}
+.cell .glowfill{position:absolute;inset:-2px;border-radius:inherit;background:linear-gradient(125deg,var(--a2),var(--a3) 78%)}
+.cell>*:not(.glowfill){z-index:1}.cell.lit .sm,.cell.lit .cn,.cell.lit .ci{color:var(--on)!important}
+.cell .ci.good{color:#3ddc97}.cell .ci.bad{color:#ff5a6e}.cell.lit .ci.bad,.cell.lit .ci.good{color:var(--on)!important}
+.cell .huge{transform-origin:0 60%}
+
+/* red words that come in letter by letter on a light scene */
+.light .big.red:not(.onc) .w.split{background:none!important}
+.light .big.red:not(.onc):not(.neon) .g{background-image:linear-gradient(180deg,#ff5a72,#d81437 75%)!important}
