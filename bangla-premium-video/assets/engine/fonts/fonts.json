@@ -1,0 +1,132 @@
+{
+ "bangla": {
+  "hind-siliguri": {
+   "bn": [
+    "hind-siliguri-bengali-500-normal.woff2",
+    "hind-siliguri-bengali-600-normal.woff2",
+    "hind-siliguri-bengali-700-normal.woff2"
+   ],
+   "lat": [
+    "hind-siliguri-latin-500-normal.woff2",
+    "hind-siliguri-latin-600-normal.woff2",
+    "hind-siliguri-latin-700-normal.woff2"
+   ]
+  },
+  "baloo-da-2": {
+   "bn": [
+    "baloo-da-2-bengali-500-normal.woff2",
+    "baloo-da-2-bengali-600-normal.woff2",
+    "baloo-da-2-bengali-800-normal.woff2"
+   ],
+   "lat": [
+    "baloo-da-2-latin-500-normal.woff2",
+    "baloo-da-2-latin-600-normal.woff2",
+    "baloo-da-2-latin-800-normal.woff2"
+   ]
+  },
+  "anek-bangla": {
+   "bn": [
+    "anek-bangla-bengali-500-normal.woff2",
+    "anek-bangla-bengali-600-normal.woff2",
+    "anek-bangla-bengali-800-normal.woff2"
+   ],
+   "lat": [
+    "anek-bangla-latin-500-normal.woff2",
+    "anek-bangla-latin-600-normal.woff2",
+    "anek-bangla-latin-800-normal.woff2"
+   ]
+  },
+  "noto-sans-bengali": {
+   "bn": [
+    "noto-sans-bengali-bengali-500-normal.woff2",
+    "noto-sans-bengali-bengali-600-normal.woff2",
+    "noto-sans-bengali-bengali-800-normal.woff2"
+   ],
+   "lat": [
+    "noto-sans-bengali-latin-500-normal.woff2",
+    "noto-sans-bengali-latin-600-normal.woff2",
+    "noto-sans-bengali-latin-800-normal.woff2"
+   ]
+  },
+  "noto-serif-bengali": {
+   "bn": [
+    "noto-serif-bengali-bengali-500-normal.woff2",
+    "noto-serif-bengali-bengali-600-normal.woff2",
+    "noto-serif-bengali-bengali-800-normal.woff2"
+   ],
+   "lat": [
+    "noto-serif-bengali-latin-500-normal.woff2",
+    "noto-serif-bengali-latin-600-normal.woff2",
+    "noto-serif-bengali-latin-800-normal.woff2"
+   ]
+  },
+  "tiro-bangla": {
+   "bn": [
+    "tiro-bangla-bengali-400-normal.woff2",
+    "tiro-bangla-bengali-400-normal.woff2",
+    "tiro-bangla-bengali-400-normal.woff2"
+   ],
+   "lat": [
+    "tiro-bangla-latin-400-normal.woff2",
+    "tiro-bangla-latin-400-normal.woff2",
+    "tiro-bangla-latin-400-normal.woff2"
+   ]
+  },
+  "galada": {
+   "bn": [
+    "galada-bengali-400-normal.woff2",
+    "galada-bengali-400-normal.woff2",
+    "galada-bengali-400-normal.woff2"
+   ],
+   "lat": [
+    "galada-latin-400-normal.woff2",
+    "galada-latin-400-normal.woff2",
+    "galada-latin-400-normal.woff2"
+   ]
+  },
+  "mina": {
+   "bn": [
+    "mina-bengali-400-normal.woff2",
+    "mina-bengali-700-normal.woff2",
+    "mina-bengali-700-normal.woff2"
+   ],
+   "lat": [
+    "mina-latin-400-normal.woff2",
+    "mina-latin-700-normal.woff2",
+    "mina-latin-700-normal.woff2"
+   ]
+  },
+  "atma": {
+   "bn": [
+    "atma-bengali-500-normal.woff2",
+    "atma-bengali-600-normal.woff2",
+    "atma-bengali-700-normal.woff2"
+   ],
+   "lat": [
+    "atma-latin-500-normal.woff2",
+    "atma-latin-600-normal.woff2",
+    "atma-latin-700-normal.woff2"
+   ]
+  }
+ },
+ "english": {
+  "outfit": {
+   "lat": [
+    "outfit-latin-600-normal.woff2",
+    "outfit-latin-800-normal.woff2"
+   ]
+  },
+  "poppins": {
+   "lat": [
+    "poppins-latin-600-normal.woff2",
+    "poppins-latin-800-normal.woff2"
+   ]
+  },
+  "montserrat": {
+   "lat": [
+    "montserrat-latin-600-normal.woff2",
+    "montserrat-latin-800-normal.woff2"
+   ]
+  }
+ }
+}
